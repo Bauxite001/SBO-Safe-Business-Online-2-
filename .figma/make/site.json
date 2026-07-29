@@ -1,0 +1,14 @@
+{
+  "title": "Safe Business Online",
+  "description": "Safe Business Online website",
+  "language": "en",
+  "robots": {
+    "index": true
+  },
+  "icons": {
+    "icon": "/favicon.png"
+  },
+  "openGraph": {
+    "image": "/og-image.png"
+  }
+}
